@@ -130,17 +130,12 @@ OctoMation实战效果：
 
 关于系统要求，软件依赖和具体安装说明，**请参考WIKI文档**：[OctoMation安装部署手册](https://github.com/flagify-com/OctoMation/wiki/OctoMation%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2%E6%89%8B%E5%86%8C)。
 
-## 免费激活
+## 免费激活(暂停)
 
-OctoMation是HoneyGuide SOAR的社区免费版，为了规范产品使用，促进社区健康发展，让我们的后续支持更加有针对性，社区免费版需要导入一个免费的授权License。
-
-您可以直接访问[OctoMation社区免费版License申请地址](https://flagify.com/e1598bd6f9a583)，也可以手机端扫码申请。
-
-<img src="images/get-octomatiion-license.png" alt="申请OctoMation社区免费版License" width="100" />
-
-成功获取免费激活的授权文件后，登录系统导入授权文件。
-
-> 建议提前将License发送邮箱[octomation_support@wuzhi-ai.com](mailto://octomation_support@wuzhi-ai.com)加入邮件服务器白名单。
+## Octomation开放免费申请至今已经有3年多了，让更多的尝试使用SOAR产品来解决安全运营的用户能够获得亲自体验，也包括更多的技术爱好者能够更多了解和交流反馈SOAR的技术，这些目标我们已经基本达成了。
+##
+## 经公司商议决定即日起关闭社区版申请通道，再次感谢Octomation社区内活跃的小伙伴们给予的支持和非常好的建议！ 
+##
 
 ## 导入社区剧本和应用（按需）
 
